@@ -1,10 +1,10 @@
-main {
+.discover-main {
   padding: 1rem;
   max-width: 1200px;
   margin: 0 auto;
 }
 
-main h1 {
+.discover-main h1 {
   margin: 0.5rem 0;
   color: #1b5e3b;
 }
@@ -17,12 +17,25 @@ main h1 {
   color: #222;
 }
 
+/* Small: 320px to 640px, one column */
 .discover-grid {
   display: grid;
   gap: 1rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "place1"
+    "place2"
+    "place3"
+    "place4"
+    "place5"
+    "place6"
+    "place7"
+    "place8";
 }
 
 .place-card {
+  display: flex;
+  flex-direction: column;
   background: #fff;
   border: 1px solid #d9d9d9;
   border-top: 4px solid #c9a227;
@@ -55,7 +68,8 @@ main h1 {
 }
 
 .place-card p {
-  margin: 0;
+  flex-grow: 1;
+  margin: 0 0 0.75rem;
 }
 
 .place-1 { grid-area: place1; }
@@ -67,18 +81,58 @@ main h1 {
 .place-7 { grid-area: place7; }
 .place-8 { grid-area: place8; }
 
-/* Small: 320px to 640px, one column */
-.discover-grid {
-  grid-template-columns: 1fr;
-  grid-template-areas:
-    "place1"
-    "place2"
-    "place3"
-    "place4"
-    "place5"
-    "place6"
-    "place7"
-    "place8";
+.learn-more {
+  align-self: flex-start;
+  padding: 0.5rem 1.25rem;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #fff;
+  background: #1b5e3b;
+  border: 2px solid #1b5e3b;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.learn-more:hover,
+.learn-more:focus-visible {
+  background: #fff;
+  color: #1b5e3b;
+}
+
+#place-dialog {
+  width: min(90vw, 24rem);
+  padding: 1rem;
+  border: 1px solid #d9d9d9;
+  border-top: 4px solid #c9a227;
+}
+
+#place-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+#place-dialog h2 {
+  margin: 0 0 0.5rem;
+  color: #1b5e3b;
+  font-size: 1.2rem;
+}
+
+#place-dialog img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+#place-dialog address {
+  margin: 0 0 0.5rem;
+  font-style: normal;
+  color: #444;
+}
+
+#place-dialog p {
+  margin: 0 0 0.75rem;
 }
 
 /* Medium: 641px to 1024px, two columns */
@@ -118,75 +172,4 @@ main h1 {
   .place-card:hover img {
     transform: scale(1.06);
   }
-}
-
-/* Learn More button */
-.place-card {
-  display: flex;
-  flex-direction: column;
-}
-
-.place-card p {
-  flex-grow: 1;
-  margin-bottom: 0.75rem;
-}
-
-.learn-more {
-  align-self: flex-start;
-  padding: 0.5rem 1.25rem;
-  font-family: inherit;
-  font-size: 1rem;
-  color: #fff;
-  background: #1b5e3b;
-  border: 2px solid #1b5e3b;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.learn-more:hover,
-.learn-more:focus-visible {
-  background: #fff;
-  color: #1b5e3b;
-}
-
-/* Learn More pop-up */
-#place-dialog {
-  width: min(90vw, 24rem);
-  padding: 1rem;
-  border: 1px solid #d9d9d9;
-  border-top: 4px solid #c9a227;
-}
-
-#place-dialog::backdrop {
-  background: rgba(0, 0, 0, 0.55);
-}
-
-#place-dialog h2 {
-  margin: 0 0 0.5rem;
-  color: #1b5e3b;
-  font-size: 1.2rem;
-}
-
-#place-dialog img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  margin-bottom: 0.75rem;
-}
-
-#place-dialog address {
-  margin: 0 0 0.5rem;
-  font-style: normal;
-  color: #444;
-}
-
-#place-dialog p {
-  margin: 0 0 0.75rem;
-}
-
-#place-dialog a {
-  color: #1b5e3b;
-  font-weight: 600;
 }
