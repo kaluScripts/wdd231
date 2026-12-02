@@ -1,0 +1,121 @@
+main {
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+main h1 {
+  margin: 0.5rem 0;
+  color: #1b5e3b;
+}
+
+.visit-message {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  background: #fff8e1;
+  border-left: 4px solid #c9a227;
+  color: #222;
+}
+
+.discover-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.place-card {
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-top: 4px solid #c9a227;
+  padding: 1rem;
+}
+
+.place-card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  color: #1b5e3b;
+}
+
+.place-card figure {
+  margin: 0 0 0.75rem;
+  overflow: hidden;
+}
+
+.place-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.place-card address {
+  margin: 0 0 0.5rem;
+  font-style: normal;
+  color: #444;
+}
+
+.place-card p {
+  margin: 0;
+}
+
+.place-1 { grid-area: place1; }
+.place-2 { grid-area: place2; }
+.place-3 { grid-area: place3; }
+.place-4 { grid-area: place4; }
+.place-5 { grid-area: place5; }
+.place-6 { grid-area: place6; }
+.place-7 { grid-area: place7; }
+.place-8 { grid-area: place8; }
+
+/* Small: 320px to 640px, one column */
+.discover-grid {
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "place1"
+    "place2"
+    "place3"
+    "place4"
+    "place5"
+    "place6"
+    "place7"
+    "place8";
+}
+
+/* Medium: 641px to 1024px, two columns */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .discover-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "place1 place2"
+      "place3 place4"
+      "place5 place6"
+      "place7 place8";
+  }
+}
+
+/* Large: 1025px and up, four columns, hover effect */
+@media (min-width: 1025px) {
+  .discover-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "place1 place2 place3 place4"
+      "place5 place6 place7 place8";
+  }
+
+  .place-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .place-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  }
+
+  .place-card img {
+    transition: transform 0.3s ease;
+  }
+
+  .place-card:hover img {
+    transform: scale(1.06);
+  }
+}
