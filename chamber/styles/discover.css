@@ -119,3 +119,74 @@ main h1 {
     transform: scale(1.06);
   }
 }
+
+/* Learn More button */
+.place-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.place-card p {
+  flex-grow: 1;
+  margin-bottom: 0.75rem;
+}
+
+.learn-more {
+  align-self: flex-start;
+  padding: 0.5rem 1.25rem;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #fff;
+  background: #1b5e3b;
+  border: 2px solid #1b5e3b;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.learn-more:hover,
+.learn-more:focus-visible {
+  background: #fff;
+  color: #1b5e3b;
+}
+
+/* Learn More pop-up */
+#place-dialog {
+  width: min(90vw, 24rem);
+  padding: 1rem;
+  border: 1px solid #d9d9d9;
+  border-top: 4px solid #c9a227;
+}
+
+#place-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+#place-dialog h2 {
+  margin: 0 0 0.5rem;
+  color: #1b5e3b;
+  font-size: 1.2rem;
+}
+
+#place-dialog img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+#place-dialog address {
+  margin: 0 0 0.5rem;
+  font-style: normal;
+  color: #444;
+}
+
+#place-dialog p {
+  margin: 0 0 0.75rem;
+}
+
+#place-dialog a {
+  color: #1b5e3b;
+  font-weight: 600;
+}
