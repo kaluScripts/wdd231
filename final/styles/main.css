@@ -768,3 +768,20 @@ main h2 {
 main section + section {
   margin-block-start: var(--space-3);
 }
+
+.info-grid .info-card {
+  margin: 0;
+}
+
+.place-card,
+.info-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .place-card:hover,
+  .info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
+  }
+}
