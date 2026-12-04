@@ -54,6 +54,11 @@ h3 {
   line-height: 1.2;
 }
 
+h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
 h1 {
   font-size: clamp(1.75rem, 5vw, 2.75rem);
   font-weight: 700;
@@ -62,11 +67,6 @@ h1 {
 h2 {
   font-size: clamp(1.4rem, 3.5vw, 2rem);
   font-weight: 700;
-}
-
-h3 {
-  font-size: 1.2rem;
-  font-weight: 600;
 }
 
 a {
@@ -583,12 +583,6 @@ main h2 + .places-grid {
   padding: var(--space-1) 0 0;
   border-top: 1px solid var(--coal);
   list-style: none;
-}
-
-.forecast-list li {
-  display: flex;
-  justify-content: space-between;
-  gap: var(--space-1);
 }
 
 .forecast-list li {
