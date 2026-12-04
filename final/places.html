@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Places to Visit in Enugu | Visit Enugu</title>
+  <meta name="description" content="Browse waterfalls, hills, history and city sights in Enugu, Nigeria. Filter by category and save the places you want to visit.">
+  <meta name="author" content="Darlene Kalu">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Visit Enugu">
+  <meta property="og:title" content="Places to Visit in Enugu | Visit Enugu">
+  <meta property="og:description" content="Browse waterfalls, hills, history and city sights in Enugu, Nigeria. Filter by category and save the places you want to visit.">
+  <meta property="og:url" content="https://kaluscripts.github.io/wdd231/final/places.html">
+  <meta property="og:image" content="https://kaluscripts.github.io/wdd231/final/images/og-image.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/places.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Visit Enugu</span>
+        <span class="brand-tagline">The Coal City</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" aria-label="Main">
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="places.html" aria-current="page">Places</a></li>
+          <li><a href="plan-your-visit.html">Plan Your Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <h1>Places to Visit in Enugu</h1>
+      <p class="lead">Waterfalls, hills, history and city life. Filter by category and save the places you want to see.</p>
+
+      <div class="controls">
+        <div class="field">
+          <label for="category-filter">Category</label>
+          <select id="category-filter"></select>
+        </div>
+        <p id="results-count" role="status"></p>
+      </div>
+
+      <p id="places-error" role="alert" hidden>The places could not be loaded. Please refresh the page and try again.</p>
+      <noscript><p>JavaScript is needed to show the places.</p></noscript>
+
+      <ul id="places-list" class="places-grid"></ul>
+    </div>
+
+    <dialog id="place-modal" class="modal" aria-label="Place details"></dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Visit Enugu &middot; Darlene Kalu &middot; WDD 231</p>
+      <ul class="footer-links">
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="#">Video demonstration</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

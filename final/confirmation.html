@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip Details Received | Visit Enugu</title>
+  <meta name="description" content="A summary of the trip details you sent to Visit Enugu, including your arrival date, travellers and main interest.">
+  <meta name="author" content="Darlene Kalu">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Visit Enugu">
+  <meta property="og:title" content="Trip Details Received | Visit Enugu">
+  <meta property="og:description" content="A summary of the trip details you sent to Visit Enugu, including your arrival date, travellers and main interest.">
+  <meta property="og:url" content="https://kaluscripts.github.io/wdd231/final/confirmation.html">
+  <meta property="og:image" content="https://kaluscripts.github.io/wdd231/final/images/og-image.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/confirmation.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Visit Enugu</span>
+        <span class="brand-tagline">The Coal City</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" aria-label="Main">
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="places.html">Places</a></li>
+          <li><a href="plan-your-visit.html">Plan Your Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <h1>Thank you, <span id="greeting-name">traveller</span></h1>
+      <p class="lead">Here is a summary of the trip details you sent.</p>
+
+      <section class="plan-section" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Your trip</h2>
+        <dl class="summary-list">
+          <div><dt>Name</dt><dd id="name"></dd></div>
+          <div><dt>Email</dt><dd id="email"></dd></div>
+          <div><dt>Arrival date</dt><dd id="arrival"></dd></div>
+          <div><dt>Travellers</dt><dd id="travellers"></dd></div>
+          <div><dt>Main interest</dt><dd id="interest"></dd></div>
+          <div><dt>Notes</dt><dd id="notes"></dd></div>
+          <div><dt>Sent</dt><dd id="timestamp"></dd></div>
+        </dl>
+        <p><a class="button" href="places.html">Browse the places</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Visit Enugu &middot; Darlene Kalu &middot; WDD 231</p>
+      <ul class="footer-links">
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="#">Video demonstration</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

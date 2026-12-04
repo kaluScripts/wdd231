@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan Your Visit to Enugu | Visit Enugu</title>
+  <meta name="description" content="Plan a trip to Enugu: local food to try, how to get around, the best time to visit, and a short form to send your trip details.">
+  <meta name="author" content="Darlene Kalu">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Visit Enugu">
+  <meta property="og:title" content="Plan Your Visit to Enugu | Visit Enugu">
+  <meta property="og:description" content="Plan a trip to Enugu: local food to try, how to get around, the best time to visit, and a short form to send your trip details.">
+  <meta property="og:url" content="https://kaluscripts.github.io/wdd231/final/plan-your-visit.html">
+  <meta property="og:image" content="https://kaluscripts.github.io/wdd231/final/images/og-image.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/plan.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Visit Enugu</span>
+        <span class="brand-tagline">The Coal City</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" aria-label="Main">
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="places.html">Places</a></li>
+          <li><a href="plan-your-visit.html" aria-current="page">Plan Your Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <h1>Plan Your Visit</h1>
+      <p class="lead">What to eat, how to get around and when to go, then tell us about your trip.</p>
+
+      <div class="info-grid">
+        <section class="info-card" aria-labelledby="food-heading">
+          <h2 id="food-heading">Food to try</h2>
+          <p>Look for okpa, a steamed bean pudding often sold in the morning, and abacha, a cassava dish served with toppings. Nkwobi and isi ewu are spiced goat dishes, usually eaten with a drink in the evening.</p>
+        </section>
+        <section class="info-card" aria-labelledby="transport-heading">
+          <h2 id="transport-heading">Getting around</h2>
+          <p>Taxis, ride-hailing apps and tricycles move people around the city. Agree on the fare before a tricycle or taxi ride. Waterfalls and hills outside the city are easiest to reach with a hired car and driver.</p>
+        </section>
+        <section class="info-card" aria-labelledby="season-heading">
+          <h2 id="season-heading">When to go</h2>
+          <p>The dry season, roughly November to March, is the easiest time for outdoor places. The rainy season, roughly April to October, brings green hills and fuller waterfalls but wetter, muddier paths.</p>
+        </section>
+      </div>
+
+      <section class="plan-section" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send your trip details</h2>
+        <p>Fill in the form and you will see a summary of your plan on the next page. Fields marked with an asterisk are required.</p>
+
+        <form class="plan-form" action="confirmation.html" method="get">
+          <div class="form-field">
+            <label for="name">Your name <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="arrival">Arrival date <span aria-hidden="true">*</span></label>
+            <input type="date" id="arrival" name="arrival" required>
+          </div>
+
+          <div class="form-field">
+            <label for="travellers">Number of travellers <span aria-hidden="true">*</span></label>
+            <input type="number" id="travellers" name="travellers" min="1" max="20" value="1" required>
+          </div>
+
+          <div class="form-field">
+            <label for="interest">Main interest <span aria-hidden="true">*</span></label>
+            <select id="interest" name="interest" required>
+              <option value="">Choose one</option>
+              <option value="Waterfalls &amp; Caves">Waterfalls &amp; Caves</option>
+              <option value="Hills &amp; Nature">Hills &amp; Nature</option>
+              <option value="History &amp; Culture">History &amp; Culture</option>
+              <option value="City Life">City Life</option>
+              <option value="A bit of everything">A bit of everything</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="notes">Anything else we should know</label>
+            <textarea id="notes" name="notes" rows="4"></textarea>
+          </div>
+
+          <input type="hidden" name="timestamp" id="timestamp">
+
+          <button class="button" type="submit">Send trip details</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Visit Enugu &middot; Darlene Kalu &middot; WDD 231</p>
+      <ul class="footer-links">
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="#">Video demonstration</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

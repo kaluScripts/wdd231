@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit Enugu | Discover the Coal City</title>
+  <meta name="description" content="Plan your trip to Enugu, Nigeria, the Coal City. Explore waterfalls, hills and resorts, check the weather and find food and travel tips.">
+  <meta name="author" content="Darlene Kalu">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Visit Enugu">
+  <meta property="og:title" content="Visit Enugu | Discover the Coal City">
+  <meta property="og:description" content="Plan your trip to Enugu, Nigeria, the Coal City. Explore waterfalls, hills and resorts, check the weather and find food and travel tips.">
+  <meta property="og:url" content="https://kaluscripts.github.io/wdd231/final/">
+  <meta property="og:image" content="https://kaluscripts.github.io/wdd231/final/images/og-image.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Visit Enugu</span>
+        <span class="brand-tagline">The Coal City</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" aria-label="Main">
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="places.html">Places</a></li>
+          <li><a href="plan-your-visit.html">Plan Your Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <img src="images/awhum-waterfall-hero.webp" width="960" height="540" fetchpriority="high" alt="Light falling between tall rock walls at Awhum Waterfall in Enugu State">
+      <div class="hero-text">
+        <h1>Discover Enugu, the Coal City</h1>
+        <p>Waterfalls, hills, history and busy city streets, with the practical details you need to plan your visit.</p>
+        <a class="button" href="places.html">Explore the places</a>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="intro-grid">
+        <section aria-labelledby="welcome-heading">
+          <h2 id="welcome-heading">Welcome to Enugu</h2>
+          <p>Enugu sits among hills in south-east Nigeria. It is called the Coal City because coal mining shaped its early growth.</p>
+          <p>This guide lists places to visit, from waterfalls and hills to markets, and helps you plan the trip: what to eat, how to get around and when to go.</p>
+        </section>
+        <section class="weather-box" aria-labelledby="weather-heading">
+          <h2 id="weather-heading">Weather in Enugu now</h2>
+          <div id="weather" role="status">Loading the current weather.</div>
+        </section>
+      </div>
+
+      <section aria-labelledby="featured-heading">
+        <h2 id="featured-heading">Featured places</h2>
+        <ul id="featured-list" class="places-grid"></ul>
+        <p class="more-link"><a href="places.html">See all places</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Visit Enugu &middot; Darlene Kalu &middot; WDD 231</p>
+      <ul class="footer-links">
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="#">Video demonstration</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
